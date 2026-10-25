@@ -20,3 +20,19 @@ Middle
 20
 
 """
+
+
+def my_numbers():
+    yield 1
+    yield 2
+    yield 3
+
+for num in my_numbers():
+    print(num)
+
+"""
+o/p:
+1
+2
+3
+"""
